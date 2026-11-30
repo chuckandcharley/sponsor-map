@@ -3201,7 +3201,7 @@
     "state": "MO",
     "zip": "63138",
     "entryDate": "June 2026",
-    "priority": false
+    "priority": true
   },
   {
     "name": "Remi",
@@ -3210,7 +3210,7 @@
     "state": "TN",
     "zip": "38041",
     "entryDate": "June 2026",
-    "priority": false
+    "priority": true
   },
   {
     "name": "Jettson",
@@ -3219,7 +3219,7 @@
     "state": "OH",
     "zip": "44021",
     "entryDate": "June 2026",
-    "priority": false
+    "priority": true
   },
   {
     "name": "Emma",
@@ -5176,7 +5176,7 @@
   },
   {
     "name": "Alma",
-    "age": "2 years old",
+    "age": "3 years old",
     "city": "Glenwood",
     "state": "AR",
     "zip": "71943",
