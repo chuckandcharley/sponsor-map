@@ -3348,15 +3348,6 @@
     "priority": true
   },
   {
-    "name": "Raelynn",
-    "age": "1 year old",
-    "city": "Bloomingdale",
-    "state": "IL",
-    "zip": "60108",
-    "entryDate": "May 2026",
-    "priority": true
-  },
-  {
     "name": "Maeve",
     "age": "5 years old",
     "city": "Chicago",
@@ -3506,15 +3497,6 @@
     "city": "Longview",
     "state": "TX",
     "zip": "75605",
-    "entryDate": "May 2026",
-    "priority": true
-  },
-  {
-    "name": "Karter",
-    "age": "6 years old",
-    "city": "North Zulch",
-    "state": "TX",
-    "zip": "77872",
     "entryDate": "May 2026",
     "priority": true
   },
@@ -6278,15 +6260,6 @@
     "city": "Anchorage",
     "state": "AK",
     "zip": "99508",
-    "entryDate": "September 2025",
-    "priority": true
-  },
-  {
-    "name": "Ellie",
-    "age": "4 years old",
-    "city": "Corryton",
-    "state": "TN",
-    "zip": "37721",
     "entryDate": "September 2025",
     "priority": true
   },
