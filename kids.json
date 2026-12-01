@@ -54,15 +54,6 @@
     "priority": false
   },
   {
-    "name": "Anastacia",
-    "age": "1 year old",
-    "city": "Chula Vista",
-    "state": "CA",
-    "zip": "91911",
-    "entryDate": "November 2026",
-    "priority": false
-  },
-  {
     "name": "GIANNI",
     "age": "1 year old",
     "city": "MERRICK",
@@ -1094,15 +1085,6 @@
     "city": "Miami",
     "state": "FL",
     "zip": "33186",
-    "entryDate": "October 2026",
-    "priority": false
-  },
-  {
-    "name": "Paul",
-    "age": "2 years old",
-    "city": "Chula Vista",
-    "state": "CA",
-    "zip": "91910",
     "entryDate": "October 2026",
     "priority": false
   },
@@ -2777,15 +2759,6 @@
     "city": "Kuttawa",
     "state": "KY",
     "zip": "42055",
-    "entryDate": "June 2026",
-    "priority": false
-  },
-  {
-    "name": "John",
-    "age": "2 years old",
-    "city": "Dodge",
-    "state": "GA",
-    "zip": "31023",
     "entryDate": "June 2026",
     "priority": false
   },
