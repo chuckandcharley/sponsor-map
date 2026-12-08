@@ -1261,7 +1261,7 @@
   },
   {
     "name": "Indiana",
-    "age": "4 years old",
+    "age": "5 years old",
     "city": "Front Royal",
     "state": "VA",
     "zip": "22630",
@@ -3111,7 +3111,7 @@
     "state": "MA",
     "zip": "01095",
     "entryDate": "June 2026",
-    "priority": false
+    "priority": true
   },
   {
     "name": "Brynlee",
@@ -3120,7 +3120,7 @@
     "state": "PA",
     "zip": "17724",
     "entryDate": "June 2026",
-    "priority": false
+    "priority": true
   },
   {
     "name": "Emma",
@@ -4735,7 +4735,7 @@
   },
   {
     "name": "Zechariah",
-    "age": "1 year old",
+    "age": "2 years old",
     "city": "Folkston",
     "state": "GA",
     "zip": "31537",
@@ -5464,7 +5464,7 @@
   },
   {
     "name": "Phoenix",
-    "age": "8 years old",
+    "age": "9 years old",
     "city": "SPRINGVILLE",
     "state": "AL",
     "zip": "35146",
