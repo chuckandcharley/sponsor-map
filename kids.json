@@ -6372,15 +6372,6 @@
     "priority": true
   },
   {
-    "name": "William",
-    "age": "3 years old",
-    "city": "Marinette",
-    "state": "WI",
-    "zip": "54143",
-    "entryDate": "October 2025",
-    "priority": true
-  },
-  {
     "name": "Presley",
     "age": "6 years old",
     "city": "Bossier City",
@@ -6485,6 +6476,15 @@
     "city": "Anchorage",
     "state": "AK",
     "zip": "99508",
+    "entryDate": "September 2025",
+    "priority": true
+  },
+  {
+    "name": "Zya",
+    "age": "4 years old",
+    "city": "Chandler",
+    "state": "AZ",
+    "zip": "85226",
     "entryDate": "September 2025",
     "priority": true
   },
