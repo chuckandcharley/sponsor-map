@@ -1035,6 +1035,15 @@
     "priority": false
   },
   {
+    "name": "Oden",
+    "age": "6 years old",
+    "city": "Little Rock",
+    "state": "AR",
+    "zip": "72207",
+    "entryDate": "October 2026",
+    "priority": false
+  },
+  {
     "name": "Sarai",
     "age": "3 years old",
     "city": "Melbourne",
@@ -1332,6 +1341,15 @@
     "priority": false
   },
   {
+    "name": "Rory",
+    "age": "4 years old",
+    "city": "Corydon",
+    "state": "IN",
+    "zip": "47112",
+    "entryDate": "October 2026",
+    "priority": false
+  },
+  {
     "name": "Alex",
     "age": "9 years old",
     "city": "sherman",
@@ -1418,6 +1436,15 @@
     "city": "Lowell",
     "state": "IN",
     "zip": "46356",
+    "entryDate": "September 2026",
+    "priority": false
+  },
+  {
+    "name": "Axel",
+    "age": "3 years old",
+    "city": "Excelsior",
+    "state": "MN",
+    "zip": "55331",
     "entryDate": "September 2026",
     "priority": false
   },
@@ -2133,6 +2160,15 @@
     "priority": false
   },
   {
+    "name": "Nora",
+    "age": "6 years old",
+    "city": "Crystal",
+    "state": "MN",
+    "zip": "55427",
+    "entryDate": "August 2026",
+    "priority": false
+  },
+  {
     "name": "Clinton Kase",
     "age": "1 year old",
     "city": "Lynchburg",
@@ -2412,6 +2448,15 @@
     "priority": false
   },
   {
+    "name": "Amelie",
+    "age": "2 years old",
+    "city": "Brooklyn Park",
+    "state": "MN",
+    "zip": "55444",
+    "entryDate": "July 2026",
+    "priority": false
+  },
+  {
     "name": "Bristol",
     "age": "5 years old",
     "city": "Lebanon",
@@ -2444,6 +2489,15 @@
     "city": "Escanaba",
     "state": "MI",
     "zip": "49829",
+    "entryDate": "July 2026",
+    "priority": false
+  },
+  {
+    "name": "Esmeralda",
+    "age": "5 years old",
+    "city": "Avondale",
+    "state": "AZ",
+    "zip": "85323",
     "entryDate": "July 2026",
     "priority": false
   },
@@ -2799,6 +2853,15 @@
     "priority": false
   },
   {
+    "name": "Julia",
+    "age": "3 years old",
+    "city": "Watkinsville",
+    "state": "GA",
+    "zip": "30677",
+    "entryDate": "June 2026",
+    "priority": false
+  },
+  {
     "name": "Alice",
     "age": "6 years old",
     "city": "Clovis",
@@ -2853,6 +2916,15 @@
     "priority": false
   },
   {
+    "name": "Carson",
+    "age": "9 years old",
+    "city": "Billings",
+    "state": "MT",
+    "zip": "59102",
+    "entryDate": "June 2026",
+    "priority": false
+  },
+  {
     "name": "Raiden",
     "age": "3 years old",
     "city": "Kuttawa",
@@ -2867,6 +2939,15 @@
     "city": "South Windsor",
     "state": "CT",
     "zip": "06074",
+    "entryDate": "June 2026",
+    "priority": false
+  },
+  {
+    "name": "Ziva",
+    "age": "2 years old",
+    "city": "Mabelvale",
+    "state": "AR",
+    "zip": "72103",
     "entryDate": "June 2026",
     "priority": false
   },
@@ -3218,6 +3299,15 @@
     "city": "Pleasant City",
     "state": "OH",
     "zip": "43772",
+    "entryDate": "June 2026",
+    "priority": true
+  },
+  {
+    "name": "Grayson",
+    "age": "6 years old",
+    "city": "Helena",
+    "state": "MT",
+    "zip": "59602",
     "entryDate": "June 2026",
     "priority": true
   },
@@ -3623,6 +3713,15 @@
     "city": "San Antonio",
     "state": "TX",
     "zip": "78211",
+    "entryDate": "May 2026",
+    "priority": true
+  },
+  {
+    "name": "Kaylin",
+    "age": "6 years old",
+    "city": "Mckinney",
+    "state": "TX",
+    "zip": "75072",
     "entryDate": "May 2026",
     "priority": true
   },
@@ -4739,6 +4838,15 @@
     "city": "Folkston",
     "state": "GA",
     "zip": "31537",
+    "entryDate": "February 2026",
+    "priority": true
+  },
+  {
+    "name": "Cora",
+    "age": "8 years old",
+    "city": "Cicero",
+    "state": "NY",
+    "zip": "13039",
     "entryDate": "February 2026",
     "priority": true
   },
