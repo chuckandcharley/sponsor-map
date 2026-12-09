@@ -1,5 +1,14 @@
 [
   {
+    "name": "Ezekiel",
+    "age": "2 years old",
+    "city": "Sanger",
+    "state": "TX",
+    "zip": "76266",
+    "entryDate": "December 2026",
+    "priority": false
+  },
+  {
     "name": "Adalyn",
     "age": "5 years old",
     "city": "Seguin",
@@ -5072,15 +5081,6 @@
     "city": "Hinesburg",
     "state": "VT",
     "zip": "05461",
-    "entryDate": "January 2026",
-    "priority": true
-  },
-  {
-    "name": "Amethyst",
-    "age": "3 years old",
-    "city": "San Antonio",
-    "state": "TX",
-    "zip": "78251",
     "entryDate": "January 2026",
     "priority": true
   },
