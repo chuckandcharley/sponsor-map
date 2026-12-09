@@ -2925,15 +2925,6 @@
     "priority": false
   },
   {
-    "name": "Carson",
-    "age": "9 years old",
-    "city": "Billings",
-    "state": "MT",
-    "zip": "59102",
-    "entryDate": "June 2026",
-    "priority": false
-  },
-  {
     "name": "Raiden",
     "age": "3 years old",
     "city": "Kuttawa",
@@ -3308,15 +3299,6 @@
     "city": "Pleasant City",
     "state": "OH",
     "zip": "43772",
-    "entryDate": "June 2026",
-    "priority": true
-  },
-  {
-    "name": "Grayson",
-    "age": "6 years old",
-    "city": "Helena",
-    "state": "MT",
-    "zip": "59602",
     "entryDate": "June 2026",
     "priority": true
   },
