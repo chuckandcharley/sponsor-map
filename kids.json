@@ -1377,15 +1377,6 @@
     "priority": false
   },
   {
-    "name": "Asher",
-    "age": "6 years old",
-    "city": "Kearns",
-    "state": "UT",
-    "zip": "84118",
-    "entryDate": "September 2026",
-    "priority": false
-  },
-  {
     "name": "Yolanda",
     "age": "4 years old",
     "city": "Running sorings",
@@ -2957,15 +2948,6 @@
     "city": "Mabelvale",
     "state": "AR",
     "zip": "72103",
-    "entryDate": "June 2026",
-    "priority": false
-  },
-  {
-    "name": "Dalton",
-    "age": "1 year old",
-    "city": "Murray",
-    "state": "UT",
-    "zip": "84107",
     "entryDate": "June 2026",
     "priority": false
   },
