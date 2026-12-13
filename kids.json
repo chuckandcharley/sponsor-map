@@ -3219,7 +3219,7 @@
     "state": "TN",
     "zip": "38372",
     "entryDate": "June 2026",
-    "priority": false
+    "priority": true
   },
   {
     "name": "Emma",
@@ -3228,7 +3228,7 @@
     "state": "AZ",
     "zip": "85326",
     "entryDate": "June 2026",
-    "priority": false
+    "priority": true
   },
   {
     "name": "Said",
