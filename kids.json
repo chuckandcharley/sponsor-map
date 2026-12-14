@@ -63,15 +63,6 @@
     "priority": false
   },
   {
-    "name": "Sophia",
-    "age": "1 year old",
-    "city": "Morris Plains",
-    "state": "NJ",
-    "zip": "07950",
-    "entryDate": "December 2026",
-    "priority": false
-  },
-  {
     "name": "Zander",
     "age": "5 years old",
     "city": "Marrero",
@@ -95,15 +86,6 @@
     "city": "Poinciana",
     "state": "FL",
     "zip": "34758",
-    "entryDate": "December 2026",
-    "priority": false
-  },
-  {
-    "name": "A’ Moura",
-    "age": "1 year old",
-    "city": "Fayetteville",
-    "state": "GA",
-    "zip": "30215",
     "entryDate": "December 2026",
     "priority": false
   },
