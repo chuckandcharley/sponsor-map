@@ -1,14 +1,5 @@
 [
   {
-    "name": "Sajjad",
-    "age": "3 years old",
-    "city": "Indianapolis",
-    "state": "IN",
-    "zip": "46237",
-    "entryDate": "December 2026",
-    "priority": false
-  },
-  {
     "name": "Christopher",
     "age": "5 years old",
     "city": "HENRICO",
@@ -41,24 +32,6 @@
     "city": "Hopkinton",
     "state": "MA",
     "zip": "01748",
-    "entryDate": "December 2026",
-    "priority": false
-  },
-  {
-    "name": "Aliyah",
-    "age": "4 years old",
-    "city": "Saint Cloud",
-    "state": "MN",
-    "zip": "56301",
-    "entryDate": "December 2026",
-    "priority": false
-  },
-  {
-    "name": "Tatiana",
-    "age": "6 years old",
-    "city": "New Sharon",
-    "state": "ME",
-    "zip": "04955",
     "entryDate": "December 2026",
     "priority": false
   },
@@ -1831,7 +1804,7 @@
     "age": "4 years old",
     "city": "Saint Cloud",
     "state": "MN",
-    "zip": "56303",
+    "zip": "56301",
     "entryDate": "September 2026",
     "priority": false
   },
