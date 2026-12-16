@@ -657,15 +657,6 @@
     "priority": false
   },
   {
-    "name": "Elijah",
-    "age": "5 years old",
-    "city": "Oxnard",
-    "state": "CA",
-    "zip": "93036",
-    "entryDate": "November 2026",
-    "priority": false
-  },
-  {
     "name": "Yolanda Irene",
     "age": "3 years old",
     "city": "Gilbert",
@@ -5054,15 +5045,6 @@
     "city": "Bloomburg",
     "state": "TX",
     "zip": "75556",
-    "entryDate": "February 2026",
-    "priority": true
-  },
-  {
-    "name": "Maeve",
-    "age": "3 years old",
-    "city": "Evans",
-    "state": "GA",
-    "zip": "30809",
     "entryDate": "February 2026",
     "priority": true
   },
